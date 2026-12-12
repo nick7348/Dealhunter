@@ -28,16 +28,16 @@
         "catKey": "mobiles",
         "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15928.0,
+        "salePrice": 15878.0,
         "discount": 30,
         "rating": 3.8,
-        "ratings": 324,
+        "ratings": 328,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797052912590
+        "addedAt": 1797111840842
     },
     {
         "id": 3,
@@ -316,23 +316,23 @@
     },
     {
         "id": 13,
-        "title": "Sony WF-C710N | Dual Noise Cancellation Wireless Bluetooth in Ear Earbuds | AI Call Quality | 40Hrs Battery W/O ANC | 30Hrs Battery with ANC - Blue",
+        "title": "Sony WF-1000XM5 Earbuds",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/61WQlEakcNL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 12990.0,
-        "salePrice": 7990.0,
-        "discount": 38,
-        "rating": 3.6,
-        "ratings": 1545,
+        "img": "sony-wf1000xm5",
+        "originalPrice": 29990,
+        "salePrice": 14990,
+        "discount": 50,
+        "rating": 4.7,
+        "ratings": 8234,
         "badges": [
-            "Live Price",
-            "Verified"
+            "COD",
+            "Limited time"
         ],
         "affiliateLink": "https://amzn.to/4sYi1jw",
-        "addedAt": 1797052913985
+        "addedAt": 1775627862390
     },
     {
         "id": 14,
@@ -444,13 +444,13 @@
         "salePrice": 7999.0,
         "discount": 38,
         "rating": 4.1,
-        "ratings": 2241,
+        "ratings": 2242,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1797052916344
+        "addedAt": 1797111844159
     },
     {
         "id": 47,
@@ -484,13 +484,13 @@
         "salePrice": 1399.0,
         "discount": 68,
         "rating": 3.9,
-        "ratings": 92165,
+        "ratings": 92180,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797052918413
+        "addedAt": 1797111845435
     },
     {
         "id": 18,
@@ -815,13 +815,13 @@
         "salePrice": 1799.0,
         "discount": 9,
         "rating": 4.4,
-        "ratings": 15521,
+        "ratings": 15525,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797052920459
+        "addedAt": 1797111847003
     },
     {
         "id": 48,
@@ -948,16 +948,16 @@
         "catKey": "beauty",
         "img": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
         "originalPrice": 1495.0,
-        "salePrice": 1249.0,
-        "discount": 16,
+        "salePrice": 1291.0,
+        "discount": 13,
         "rating": 4.2,
-        "ratings": 58626,
+        "ratings": 58650,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797052922036
+        "addedAt": 1797111848746
     },
     {
         "id": 35,
