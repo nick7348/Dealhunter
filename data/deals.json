@@ -28,16 +28,16 @@
         "catKey": "mobiles",
         "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15798.0,
+        "salePrice": 15780.0,
         "discount": 31,
         "rating": 3.8,
-        "ratings": 333,
+        "ratings": 334,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797163749280
+        "addedAt": 1797233182884
     },
     {
         "id": 3,
@@ -316,23 +316,23 @@
     },
     {
         "id": 13,
-        "title": "Sony WF-1000XM5 Earbuds",
+        "title": "Sony WF-1000XM5 Best Active Noise Cancelling Wireless Bluetooth Earbuds with Mic, TWS, Up to 24 Hours Battery Life - Black",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "sony-wf1000xm5",
-        "originalPrice": 29990,
-        "salePrice": 14990,
-        "discount": 50,
-        "rating": 4.7,
-        "ratings": 8234,
+        "img": "https://m.media-amazon.com/images/I/61GJAFdM9pL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 29990.0,
+        "salePrice": 16989.0,
+        "discount": 43,
+        "rating": 3.9,
+        "ratings": 4714,
         "badges": [
-            "COD",
-            "Limited time"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4sYi1jw",
-        "addedAt": 1775627862390
+        "addedAt": 1797233185123
     },
     {
         "id": 14,
@@ -450,7 +450,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1797163752535
+        "addedAt": 1797233186623
     },
     {
         "id": 47,
@@ -484,13 +484,13 @@
         "salePrice": 1399.0,
         "discount": 68,
         "rating": 3.9,
-        "ratings": 92205,
+        "ratings": 92216,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797163754375
+        "addedAt": 1797233189118
     },
     {
         "id": 18,
@@ -805,15 +805,15 @@
     },
     {
         "id": 38,
-        "title": "Logitech M331 Silent Plus Wireless Mouse, 2.4GHz with USB Nano Receiver, 1000 DPI Optical Tracking, 3 Buttons, 24 Month Life Battery, PC/Mac/Laptop - Red",
+        "title": "Logitech M331 Silent Plus Wireless Mouse, 2.4GHz with USB Nano Receiver, 1000 DPI Optical Tracking, 3 Buttons, 24 Month Battery Life, PC/Mac/Laptop - Black",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Appliances",
         "catKey": "appliances",
-        "img": "https://m.media-amazon.com/images/I/51C84d3UrDL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 1995.0,
-        "salePrice": 1799.0,
-        "discount": 9,
+        "img": "https://m.media-amazon.com/images/I/61ejNxPGjFL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 1645.0,
+        "salePrice": 1295.0,
+        "discount": 21,
         "rating": 4.4,
         "ratings": 15525,
         "badges": [
@@ -821,7 +821,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797163756120
+        "addedAt": 1797233190961
     },
     {
         "id": 48,
@@ -948,16 +948,16 @@
         "catKey": "beauty",
         "img": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
         "originalPrice": 1495.0,
-        "salePrice": 1248.0,
-        "discount": 16,
+        "salePrice": 1291.0,
+        "discount": 13,
         "rating": 4.2,
-        "ratings": 58669,
+        "ratings": 58673,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797163758021
+        "addedAt": 1797233192504
     },
     {
         "id": 35,
