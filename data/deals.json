@@ -28,16 +28,16 @@
         "catKey": "mobiles",
         "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15780.0,
+        "salePrice": 15693.0,
         "discount": 31,
         "rating": 3.8,
-        "ratings": 334,
+        "ratings": 347,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797233182884
+        "addedAt": 1797327612437
     },
     {
         "id": 3,
@@ -316,23 +316,23 @@
     },
     {
         "id": 13,
-        "title": "Sony WF-1000XM5 Best Active Noise Cancelling Wireless Bluetooth Earbuds with Mic, TWS, Up to 24 Hours Battery Life - Black",
+        "title": "Sony WF-1000XM5 Earbuds",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/61GJAFdM9pL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 29990.0,
-        "salePrice": 16989.0,
-        "discount": 43,
-        "rating": 3.9,
-        "ratings": 4714,
+        "img": "sony-wf1000xm5",
+        "originalPrice": 29990,
+        "salePrice": 14990,
+        "discount": 50,
+        "rating": 4.7,
+        "ratings": 8234,
         "badges": [
-            "Live Price",
-            "Verified"
+            "COD",
+            "Limited time"
         ],
         "affiliateLink": "https://amzn.to/4sYi1jw",
-        "addedAt": 1797233185123
+        "addedAt": 1775627862390
     },
     {
         "id": 14,
@@ -434,23 +434,23 @@
     },
     {
         "id": 39,
-        "title": "Samsung Galaxy Buds3 FE (Black) with Galaxy AI | ANC | 360-Audio | IP54 | 11mm Dynamic Driver",
+        "title": "Samsung Galaxy Buds Core (Black) Galaxy AI Enabled in-Ear TWS with ANC | Enriched Bass | 6 Mic Setup | IP54 | 35hrs Battery | Touch Controls",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/619sy14HnYL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 14999.0,
-        "salePrice": 9659.0,
-        "discount": 35,
-        "rating": 4.2,
-        "ratings": 154,
+        "img": "https://m.media-amazon.com/images/I/61WRrNa6BIL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 9999.0,
+        "salePrice": 3399.0,
+        "discount": 66,
+        "rating": 4.1,
+        "ratings": 4503,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1797233186623
+        "addedAt": 1797327615853
     },
     {
         "id": 47,
@@ -474,23 +474,23 @@
     },
     {
         "id": 49,
-        "title": "boAt Airdopes 141/8, Low Latency, ENx Tech, 42HRS Battery, Fast Charge, Stream Ad Free Music via App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Bold Black)",
+        "title": "boAt Airdopes 141 TWS Earbuds",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/71RFdy6y6LL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 4490.0,
-        "salePrice": 1399.0,
-        "discount": 68,
-        "rating": 3.9,
-        "ratings": 92216,
+        "img": "boat-airdopes-141",
+        "originalPrice": 4490,
+        "salePrice": 1099,
+        "discount": 76,
+        "rating": 4.1,
+        "ratings": 345000,
         "badges": [
-            "Live Price",
-            "Verified"
+            "COD",
+            "Best seller"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797233189118
+        "addedAt": 1775547862390
     },
     {
         "id": 18,
@@ -815,13 +815,13 @@
         "salePrice": 1295.0,
         "discount": 21,
         "rating": 4.4,
-        "ratings": 15525,
+        "ratings": 15526,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797233190961
+        "addedAt": 1797327619374
     },
     {
         "id": 48,
@@ -948,16 +948,16 @@
         "catKey": "beauty",
         "img": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
         "originalPrice": 1495.0,
-        "salePrice": 1291.0,
-        "discount": 13,
+        "salePrice": 1180.0,
+        "discount": 21,
         "rating": 4.2,
-        "ratings": 58673,
+        "ratings": 58708,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797233192504
+        "addedAt": 1797327621354
     },
     {
         "id": 35,
