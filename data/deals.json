@@ -21,23 +21,23 @@
     },
     {
         "id": 2,
-        "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
+        "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh Battery | 6.74\" PLS LCD Display | Dimensity 6300 | Octa Core Processor |",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Mobiles",
         "catKey": "mobiles",
-        "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
+        "img": "https://m.media-amazon.com/images/I/81h7H0YyfLL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15669.0,
+        "salePrice": 15689.0,
         "discount": 31,
-        "rating": 3.8,
-        "ratings": 347,
+        "rating": 3.7,
+        "ratings": 412,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797399610822
+        "addedAt": 1797439738750
     },
     {
         "id": 3,
@@ -316,23 +316,23 @@
     },
     {
         "id": 13,
-        "title": "Sony WF-1000XM5 Earbuds",
+        "title": "Sony WF-C710N | Dual Noise Cancellation Wireless Bluetooth in Ear Earbuds | AI Call Quality | 40Hrs Battery W/O ANC | 30Hrs Battery with ANC - Blue",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "sony-wf1000xm5",
-        "originalPrice": 29990,
-        "salePrice": 14990,
-        "discount": 50,
-        "rating": 4.7,
-        "ratings": 8234,
+        "img": "https://m.media-amazon.com/images/I/61WQlEakcNL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 12990.0,
+        "salePrice": 7986.0,
+        "discount": 38,
+        "rating": 3.6,
+        "ratings": 1556,
         "badges": [
-            "COD",
-            "Limited time"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4sYi1jw",
-        "addedAt": 1775627862390
+        "addedAt": 1797439740707
     },
     {
         "id": 14,
@@ -434,22 +434,23 @@
     },
     {
         "id": 39,
-        "title": "Samsung Galaxy Buds FE",
+        "title": "Samsung Galaxy Buds FE (White)| Powerful Active Noise Cancellation | Enriched Bass Sound | Ergonomic Design | 30-Hour Battery Life",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "samsung-buds-fe",
-        "originalPrice": 9999,
-        "salePrice": 3999,
-        "discount": 60,
-        "rating": 4.3,
-        "ratings": 21000,
+        "img": "https://m.media-amazon.com/images/I/61dTcv+ma3L._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 12999.0,
+        "salePrice": 7999.0,
+        "discount": 38,
+        "rating": 4.1,
+        "ratings": 2243,
         "badges": [
-            "SBI 10% off"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1775567862390
+        "addedAt": 1797439743300
     },
     {
         "id": 47,
@@ -473,23 +474,23 @@
     },
     {
         "id": 49,
-        "title": "boAt Airdopes 141/8, Low Latency, ENx Tech, 42HRS Battery, Fast Charge, Stream Ad Free Music via App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Bold Black)",
+        "title": "boAt 2026 Launch Airdopes 141, Up to 50 Hours Playtime, Quad Mic ENx™ Tech, Dual EQ Modes, 13mm Drivers, BEAST™ Mode, ASAP™ Charge, IWP™ Technology, BT v5.3, IPX4 Resistant TWS Earbuds(Matte Charcoal)",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/71RFdy6y6LL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 4490.0,
-        "salePrice": 999.0,
+        "img": "https://m.media-amazon.com/images/I/61+pMdr6lOL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 3999.0,
+        "salePrice": 899.0,
         "discount": 77,
         "rating": 3.9,
-        "ratings": 92249,
+        "ratings": 26046,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797399616102
+        "addedAt": 1797439745328
     },
     {
         "id": 18,
@@ -820,7 +821,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797399618280
+        "addedAt": 1797439747381
     },
     {
         "id": 48,
@@ -950,13 +951,13 @@
         "salePrice": 1291.0,
         "discount": 13,
         "rating": 4.2,
-        "ratings": 58709,
+        "ratings": 58708,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797399619719
+        "addedAt": 1797439750126
     },
     {
         "id": 35,
