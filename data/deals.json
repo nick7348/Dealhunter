@@ -21,23 +21,23 @@
     },
     {
         "id": 2,
-        "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh Battery | 6.74\" PLS LCD Display | Dimensity 6300 | Octa Core Processor |",
+        "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Mobiles",
         "catKey": "mobiles",
-        "img": "https://m.media-amazon.com/images/I/81h7H0YyfLL._AC_UY654_FMwebp_QL65_.jpg",
+        "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
         "salePrice": 15669.0,
         "discount": 31,
         "rating": 3.8,
-        "ratings": 422,
+        "ratings": 359,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797510845173
+        "addedAt": 1797544332040
     },
     {
         "id": 3,
@@ -434,23 +434,22 @@
     },
     {
         "id": 39,
-        "title": "Samsung Galaxy Buds Core (Black) Galaxy AI Enabled in-Ear TWS with ANC | Enriched Bass | 6 Mic Setup | IP54 | 35hrs Battery | Touch Controls",
+        "title": "Samsung Galaxy Buds FE",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/61WRrNa6BIL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 9999.0,
-        "salePrice": 3399.0,
-        "discount": 66,
-        "rating": 4.1,
-        "ratings": 4525,
+        "img": "samsung-buds-fe",
+        "originalPrice": 9999,
+        "salePrice": 3999,
+        "discount": 60,
+        "rating": 4.3,
+        "ratings": 21000,
         "badges": [
-            "Live Price",
-            "Verified"
+            "SBI 10% off"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1797510848689
+        "addedAt": 1775567862390
     },
     {
         "id": 47,
@@ -474,23 +473,23 @@
     },
     {
         "id": 49,
-        "title": "boAt Airdopes 141 Gen 2, 4 Mics ENx Tech, 48 Hrs Playback, Fast Charge, Low Latency, IPX4, v5.4 Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Active Black)",
+        "title": "boAt 2026 Launch Airdopes 141, Up to 50 Hours Playtime, Quad Mic ENx™ Tech, Dual EQ Modes, 13mm Drivers, BEAST™ Mode, ASAP™ Charge, IWP™ Technology, BT v5.3, IPX4 Resistant TWS Earbuds(Matte Charcoal)",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/61WptHqJiUL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 3990.0,
-        "salePrice": 999.0,
-        "discount": 74,
+        "img": "https://m.media-amazon.com/images/I/61+pMdr6lOL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 3999.0,
+        "salePrice": 899.0,
+        "discount": 77,
         "rating": 3.9,
-        "ratings": 92273,
+        "ratings": 26048,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797510850329
+        "addedAt": 1797544336977
     },
     {
         "id": 18,
@@ -821,7 +820,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797510852697
+        "addedAt": 1797544338605
     },
     {
         "id": 48,
@@ -948,16 +947,16 @@
         "catKey": "beauty",
         "img": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
         "originalPrice": 1495.0,
-        "salePrice": 1248.0,
-        "discount": 16,
+        "salePrice": 1179.0,
+        "discount": 21,
         "rating": 4.2,
-        "ratings": 58749,
+        "ratings": 58750,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797510854521
+        "addedAt": 1797544341613
     },
     {
         "id": 35,
