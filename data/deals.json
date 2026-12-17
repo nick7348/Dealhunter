@@ -28,16 +28,16 @@
         "catKey": "mobiles",
         "img": "https://m.media-amazon.com/images/I/81h7H0YyfLL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15685.0,
+        "salePrice": 15669.0,
         "discount": 31,
-        "rating": 3.7,
-        "ratings": 415,
+        "rating": 3.8,
+        "ratings": 422,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797483565012
+        "addedAt": 1797510845173
     },
     {
         "id": 3,
@@ -434,22 +434,23 @@
     },
     {
         "id": 39,
-        "title": "Samsung Galaxy Buds FE",
+        "title": "Samsung Galaxy Buds Core (Black) Galaxy AI Enabled in-Ear TWS with ANC | Enriched Bass | 6 Mic Setup | IP54 | 35hrs Battery | Touch Controls",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "samsung-buds-fe",
-        "originalPrice": 9999,
-        "salePrice": 3999,
-        "discount": 60,
-        "rating": 4.3,
-        "ratings": 21000,
+        "img": "https://m.media-amazon.com/images/I/61WRrNa6BIL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 9999.0,
+        "salePrice": 3399.0,
+        "discount": 66,
+        "rating": 4.1,
+        "ratings": 4525,
         "badges": [
-            "SBI 10% off"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1775567862390
+        "addedAt": 1797510848689
     },
     {
         "id": 47,
@@ -473,23 +474,23 @@
     },
     {
         "id": 49,
-        "title": "boAt 2026 Launch Airdopes 141, Up to 50 Hours Playtime, Quad Mic ENx™ Tech, Dual EQ Modes, 13mm Drivers, BEAST™ Mode, ASAP™ Charge, IWP™ Technology, BT v5.3, IPX4 Resistant TWS Earbuds(Matte Charcoal)",
+        "title": "boAt Airdopes 141 Gen 2, 4 Mics ENx Tech, 48 Hrs Playback, Fast Charge, Low Latency, IPX4, v5.4 Bluetooth Earbuds, TWS Ear Buds Wireless Earphones with mic (Active Black)",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "https://m.media-amazon.com/images/I/61+pMdr6lOL._AC_UY654_FMwebp_QL65_.jpg",
-        "originalPrice": 3999.0,
-        "salePrice": 899.0,
-        "discount": 77,
+        "img": "https://m.media-amazon.com/images/I/61WptHqJiUL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 3990.0,
+        "salePrice": 999.0,
+        "discount": 74,
         "rating": 3.9,
-        "ratings": 26047,
+        "ratings": 92273,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797483580058
+        "addedAt": 1797510850329
     },
     {
         "id": 18,
@@ -814,13 +815,13 @@
         "salePrice": 1295.0,
         "discount": 21,
         "rating": 4.4,
-        "ratings": 15526,
+        "ratings": 15529,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797483582356
+        "addedAt": 1797510852697
     },
     {
         "id": 48,
@@ -947,16 +948,16 @@
         "catKey": "beauty",
         "img": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
         "originalPrice": 1495.0,
-        "salePrice": 1180.0,
-        "discount": 21,
+        "salePrice": 1248.0,
+        "discount": 16,
         "rating": 4.2,
-        "ratings": 58708,
+        "ratings": 58749,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797483585708
+        "addedAt": 1797510854521
     },
     {
         "id": 35,
