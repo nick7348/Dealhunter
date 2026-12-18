@@ -21,23 +21,23 @@
     },
     {
         "id": 2,
-        "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh Battery | 6.74\" PLS LCD Display | Dimensity 6300 | Octa Core Processor |",
+        "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Mobiles",
         "catKey": "mobiles",
-        "img": "https://m.media-amazon.com/images/I/81h7H0YyfLL._AC_UY654_FMwebp_QL65_.jpg",
+        "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
-        "salePrice": 15659.0,
+        "salePrice": 15641.0,
         "discount": 31,
         "rating": 3.8,
-        "ratings": 424,
+        "ratings": 364,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797595749803
+        "addedAt": 1797630047222
     },
     {
         "id": 3,
@@ -444,13 +444,13 @@
         "salePrice": 4999.0,
         "discount": 50,
         "rating": 4.1,
-        "ratings": 4532,
+        "ratings": 4534,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1797595753218
+        "addedAt": 1797630052693
     },
     {
         "id": 47,
@@ -490,7 +490,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797595754770
+        "addedAt": 1797630054489
     },
     {
         "id": 18,
@@ -815,13 +815,13 @@
         "salePrice": 1295.0,
         "discount": 21,
         "rating": 4.4,
-        "ratings": 15531,
+        "ratings": 15534,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797595756395
+        "addedAt": 1797630059032
     },
     {
         "id": 48,
@@ -951,13 +951,13 @@
         "salePrice": 999.0,
         "discount": 33,
         "rating": 4.2,
-        "ratings": 58778,
+        "ratings": 58789,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797595758239
+        "addedAt": 1797630063599
     },
     {
         "id": 35,
