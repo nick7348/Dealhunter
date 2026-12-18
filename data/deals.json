@@ -21,23 +21,23 @@
     },
     {
         "id": 2,
-        "title": "Samsung Galaxy F70e 5G (Limelight Green, 128 GB) (4 GB RAM) | 6000 mAh Battery | Dimensity 6300 | Octa Core Processor | 6.74\" PLS LCD Display",
+        "title": "Samsung Galaxy F70e 5G (Spotlight Blue, 128 GB) (4 GB RAM) | 6000 mAh Battery | 6.74\" PLS LCD Display | Dimensity 6300 | Octa Core Processor |",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Mobiles",
         "catKey": "mobiles",
-        "img": "https://m.media-amazon.com/images/I/61OcW66kbDL._AC_UY654_FMwebp_QL65_.jpg",
+        "img": "https://m.media-amazon.com/images/I/81h7H0YyfLL._AC_UY654_FMwebp_QL65_.jpg",
         "originalPrice": 22999.0,
         "salePrice": 15669.0,
         "discount": 31,
         "rating": 3.8,
-        "ratings": 359,
+        "ratings": 422,
         "badges": [
             "Live Price",
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4cdMu64",
-        "addedAt": 1797544332040
+        "addedAt": 1797567863290
     },
     {
         "id": 3,
@@ -316,23 +316,23 @@
     },
     {
         "id": 13,
-        "title": "Sony WF-1000XM5 Earbuds",
+        "title": "Sony WF-C710N | Dual Noise Cancellation Wireless Bluetooth in Ear Earbuds | AI Call Quality | 40Hrs Battery W/O ANC | 30Hrs Battery with ANC - Blue",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "sony-wf1000xm5",
-        "originalPrice": 29990,
-        "salePrice": 14990,
-        "discount": 50,
-        "rating": 4.7,
-        "ratings": 8234,
+        "img": "https://m.media-amazon.com/images/I/61WQlEakcNL._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 12990.0,
+        "salePrice": 7489.0,
+        "discount": 42,
+        "rating": 3.6,
+        "ratings": 1560,
         "badges": [
-            "COD",
-            "Limited time"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4sYi1jw",
-        "addedAt": 1775627862390
+        "addedAt": 1797567865092
     },
     {
         "id": 14,
@@ -434,22 +434,23 @@
     },
     {
         "id": 39,
-        "title": "Samsung Galaxy Buds FE",
+        "title": "Samsung Galaxy Buds FE (White)| Powerful Active Noise Cancellation | Enriched Bass Sound | Ergonomic Design | 30-Hour Battery Life",
         "store": "Amazon",
         "storeKey": "amazon",
         "category": "Audio",
         "catKey": "audio",
-        "img": "samsung-buds-fe",
-        "originalPrice": 9999,
-        "salePrice": 3999,
-        "discount": 60,
-        "rating": 4.3,
-        "ratings": 21000,
+        "img": "https://m.media-amazon.com/images/I/61dTcv+ma3L._AC_UY654_FMwebp_QL65_.jpg",
+        "originalPrice": 12999.0,
+        "salePrice": 7999.0,
+        "discount": 38,
+        "rating": 4.1,
+        "ratings": 2244,
         "badges": [
-            "SBI 10% off"
+            "Live Price",
+            "Verified"
         ],
         "affiliateLink": "https://amzn.to/4dCn7NC",
-        "addedAt": 1775567862390
+        "addedAt": 1797567867317
     },
     {
         "id": 47,
@@ -489,7 +490,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/3Q2KcPM",
-        "addedAt": 1797544336977
+        "addedAt": 1797567869033
     },
     {
         "id": 18,
@@ -820,7 +821,7 @@
             "Verified"
         ],
         "affiliateLink": "https://amzn.to/4coLKv7",
-        "addedAt": 1797544338605
+        "addedAt": 1797567870858
     },
     {
         "id": 48,
@@ -956,7 +957,7 @@
             "Verified"
         ],
         "affiliateLink": "https://www.amazon.in/s?k=philips+hair+straightener+hp8302&tag=dealhunte065d-21",
-        "addedAt": 1797544341613
+        "addedAt": 1797567872739
     },
     {
         "id": 35,
